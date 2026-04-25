@@ -1,0 +1,10 @@
+pandas
+numpy
+matplotlib
+scikit-learn
+tensorflow
+streamlit
+fastapi
+uvicorn
+requests
+beautifulsoup4
